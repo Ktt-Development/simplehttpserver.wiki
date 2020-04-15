@@ -1,5 +1,5 @@
 #### Introduction
-- [Home]()
+- [Home](home)
 - [Setup](setup)
 #### Server
 #### Exchanges
