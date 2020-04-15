@@ -18,5 +18,11 @@ server.createContext(
 );
 ```
 
+Contexts in a Http Server are case sensitive and will use the most specific context available.
+
+**Example:** If a user goes to `/this/web/page` and there are only handlers for `/this` and `/this/web`, then the context `/this/web` would be used because it is the most specific one that exists on the server.
+
+Consequently this means by adding any amount of context the root `/` context (typically the `index` or homepage) would never be accessed because it is always the least specific. This can be resolved by using a [root handler](root-handler)
+
 ### Next: [Using Handlers](Simple-Http-Handler)
 ### Next: [Accessing The Server](Accessing-The-Server)
