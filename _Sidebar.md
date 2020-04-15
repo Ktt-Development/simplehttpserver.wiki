@@ -1,6 +1,6 @@
-#### Introduction
+### Introduction
 - [Home](home)
 - [Setup](setup)
-#### Server
-#### Exchanges
-#### Handlers
+### Server
+### Exchanges
+### Handlers
