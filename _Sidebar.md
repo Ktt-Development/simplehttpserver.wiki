@@ -1,6 +1,6 @@
 #### Introduction
 - [Home]()
-- [Setup]()
+- [Setup](setup)
 #### Server
 #### Exchanges
 #### Handlers
