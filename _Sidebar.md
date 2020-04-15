@@ -5,6 +5,7 @@
 - [Creating an Http Server](server)
 - ~~[Creating an Https Server](server-https)~~
 - [Adding contexts](contexts)
+- [Accessing The Server](access)
 ### Exchanges
 - [SimpleHttpExchange](exchange)
 ### Handlers
