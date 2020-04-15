@@ -38,3 +38,5 @@ server.createContext(
 ```
 
 The information that the user receives is the information passed to the simplified `#send` method and the response headers. More information on this can be found [here](Simple-Http-Exchange).
+
+### Next: [Simple Http Exchange](Simple-Http-Exchange)
