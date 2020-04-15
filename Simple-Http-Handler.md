@@ -39,4 +39,20 @@ server.createContext(
 
 The information that the user receives is the information passed to the simplified `#send` method and the response headers. More information on this can be found [here](Simple-Http-Exchange).
 
+### For Developers: No Exception Thrown
+
+Any exceptions thrown in handlers are not sent to the server, they are consumed by the handler. Stack trace information can only be retrieved using a try catch.
+```java
+final HttpHandler handler = new HttpHandler(){
+    @Override
+    public final void handle(final HttpExchange httpExchange){
+        try{
+            // ...
+        }catch(final Exception e){
+            e.printStackTrace();
+        }
+    }
+}
+```
+
 ### Next: [Simple Http Exchange](Simple-Http-Exchange)
