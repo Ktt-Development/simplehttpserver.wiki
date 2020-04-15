@@ -11,7 +11,7 @@ server.createContext(
     "/some/other/web/page",
     new HttpHandler(){
         @Override
-        public final void handle(final HttpExchange exchange) throws IOException {
+        public final void handle(final HttpExchange exchange){
             // ...
         }  
     }
