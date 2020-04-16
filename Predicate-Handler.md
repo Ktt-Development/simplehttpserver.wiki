@@ -1,14 +1,13 @@
 ### Predicate Handler
 
-This handler accepts a `Predicate<SimpleHttpExchange>` and uses that to determine which handler to send the request to.
-
+This handler accepts a `Predicate<HttpExchange>` and uses that to determine which handler to send the request to.
 
 ```java
 final HttpHandler trueHandler = new HttpHandler(){ /* ... */ };
 final HttpHandler falseHandler = new HttpHandler(){ /* ... */ };
-final Predicate<SimpleHttpExchange> predicate = new Predicate<>(){
+final Predicate<HttpExchange> predicate = new Predicate<>(){
     @Override
-    public final boolean test(SimpleHttpExchange exchange){
+    public final boolean test(HttpExchange exchange){
         return true;
     }
 }
