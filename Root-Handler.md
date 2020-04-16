@@ -2,7 +2,7 @@
 
 This handler **must** be added to the `/` context.
 
-This handler helps resolve the issue of the root `/` context never being accessible. This also helps handle requests to contexts that don't exist. 
+This handler helps resolve the issue of the root `/` context handling requests with no context.
 
 **Example:**
 
