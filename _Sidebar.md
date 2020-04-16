@@ -17,8 +17,8 @@
 - [File Handler](File-Handler)
 - [SSE Handler](Server-Sent-Events-Handler)
 ### Other Features
-- [Authenticator](authenticator)
-- [Cookies](cookies)
-- [HttpSession](session)
+- [Authenticator](Authenticator)
+- [Cookies](Cookies)
+- [HttpSession](Http-Session)
 ---
 - [Documentation](https://www.kttdevelopment.com/simplehttpserver/docs)
