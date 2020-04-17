@@ -12,5 +12,5 @@ This is the handler for the context.
 ### Max Time
 This is the maximum time that the context will exist for in milliseconds. The temporary context will be removed after the first connection, or after it reaches this time, whichever comes first. By default the context will not delete itself until the first connection.
 
-### For Developers:
+## For Developers:
 The `#createTemporaryContext` method returns the `HttpContext` of the temporary handler, which wraps any handlers passed as a parameter. This also means that the server is actually hosting the temporary handler and not the handler passed by the parameter.
