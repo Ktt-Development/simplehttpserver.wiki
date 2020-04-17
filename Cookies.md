@@ -7,4 +7,4 @@ Cookies can be set by using `#setCookie(SimpleHttpCookie)` in the [exchange](Sim
 ## Simple Http Cookie
 The cookie constructor requires a name, value, secure and httpOnly fields. More information on the parameters can be found [here](https://developer.mozilla.org/en-US/docs/Web/HTTP/Cookies).
 
-## Next: [HttpSession](Http-Session)
+### Next: [HttpSession](Http-Session)
