@@ -1,10 +1,10 @@
-### Root Handler
+## Root Handler
 
 This handler **must** be added to the `/` context.
 
 This handler helps resolve the issue of the root `/` context handling requests with no context.
 
-**Example:**
+### Example:
 
 ```java
 final HttpHandler indexHandler  = new HttpHandler(){ /* ... */ };
