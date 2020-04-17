@@ -1,4 +1,4 @@
-### Adding Contexts
+## Adding Contexts
 
 Contexts (more commonly known as *pages*) can be added using `#createContext(String)` and `#createContext(String,HttpHandler)`, where the first parameter is the context on the server and the [handler](Simple-Http-Handler) is the content.
 
