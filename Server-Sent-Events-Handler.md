@@ -1,4 +1,4 @@
-### SSE Handler
+## SSE Handler
 
 The server sent events (SSE) handler allows a constant server to client connection stream of data. More information on what an SSE is can be found [here](https://www.w3schools.com/html/html5_serversentevents.asp).
 
