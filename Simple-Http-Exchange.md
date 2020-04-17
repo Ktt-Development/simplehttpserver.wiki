@@ -43,5 +43,19 @@ This library adds support for multipart forms in a map containing the headers, c
 ```
 Note that files sent through an exchange will be sent as bytes and not a file.
 
+## Response
+
+To send response headers you would set the headers in the `#getResponseHeaders()` method and send using the `#sendReponseHeaders(int,long)` or using the easier `#send(...)` method provided by the library.
+
+The headers are sent with a response code. More information on those can be found [here](https://www.iana.org/assignments/http-status-codes/http-status-codes.xhtml).
+
+## Sending Data
+
+Data can be sent to the user using the `#send(...)` method. To send data you would write to the `OutputStream` provided to the exchange, this library simplifies this so you only have to pass a `String` or `byte` array to the `#send(...)` method. 
+
+The gzip parameter allows you to zip the response to the client to send more efficiently.
+
+When you are done you must use the `#close()` method to avoid a potential memory leak.
+
 #### Next: [Cookies](cookies)
-#### Next: [Http Session](session)
+#### Next: [Http-Session](session)
