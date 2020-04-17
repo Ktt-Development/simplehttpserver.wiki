@@ -42,3 +42,6 @@ This library adds support for multipart forms in a map containing the headers, c
 }
 ```
 Note that files sent through an exchange will be sent as bytes and not a file.
+
+#### Next: [Cookies](cookies)
+#### Next: [Http Session](session)
