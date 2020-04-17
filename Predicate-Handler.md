@@ -1,4 +1,4 @@
-### Predicate Handler
+## Predicate Handler
 
 This handler accepts a `Predicate<HttpExchange>` and uses that to determine which handler to send the request to.
 
