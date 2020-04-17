@@ -1,8 +1,8 @@
-### Redirect Handler
+## Redirect Handler
 
 This handler simply redirects the user to a different page, without leaving it in the history. The URL to redirect to is passed in the constructor of this handler.
 
-**Example:**
+### Example:
 
 ```java
 final HttpServer server = HttpServer.create(8080):
