@@ -2,6 +2,8 @@
 
 This handler accepts a `Predicate<HttpExchange>` and uses that to determine which handler to send the request to.
 
+### Example:
+
 ```java
 final HttpHandler trueHandler = new HttpHandler(){ /* ... */ };
 final HttpHandler falseHandler = new HttpHandler(){ /* ... */ };
