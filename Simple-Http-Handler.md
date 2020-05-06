@@ -28,7 +28,7 @@ This library simplifies this with a `SimpleHttpHandler`; this is similar to the 
 final HttpServer server = HttpServer.create(8080):
 server.createContext(
     "/",
-    new HttpHandler(){
+    new SimpleHttpHandler(){
         @Override
         public final void handle(final SimpleHttpExchange exchange){
             // handle the request here
