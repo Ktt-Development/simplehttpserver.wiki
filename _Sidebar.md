@@ -23,4 +23,4 @@
 - [[Cookies]]
 - [HttpSession](Http-Session)
 ---
-- [Documentation](https://www.kttdevelopment.com/simplehttpserver/docs)
+- [Documentation](https://www.kttdevelopment.com/repository/simplehttpserver/docs/)
