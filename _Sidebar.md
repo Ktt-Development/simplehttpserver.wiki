@@ -1,25 +1,26 @@
 ### Introduction
-- [Home](home)
-- [Setup](setup)
+- [[Home]]
+- [[Setup]]
 ### Server
-- [Creating an Http Server](Creating-A-Simple-Http-Server)
-- ~~[Creating an Https Server](Creating-A-Simple-Https-Server)~~
-- [Adding Contexts](Adding-Contexts)
-- [Accessing The Server](Accessing-The-Server)
+- [Creating a Http Server](Creating-A-Simple-Http-Server)
+- ~~[Creating a Https Server](Creating-A-Simple-Https-Server)~~
+- [[Adding Contexts]]
+- [[Accessing The Server]]
+- [[Multithreaded Server]]
 ### Exchanges
 - [SimpleHttpExchange](Simple-Http-Exchange)
 ### Handlers
 - [SimpleHttpHandler](Simple-Http-Handler)
-- [Redirect Handler](Redirect-Handler)
-- [Predicate Handler](Predicate-Handler)
-  - [Root Handler](Root-Handler)
-- [File Handler](File-Handler)
+- [[Redirect Handler]]
+- [[Predicate Handler]]
+  - [[Root Handler]]
+- [[File Handler]]
 - [SSE Handler](Server-Sent-Events-Handler)
-- [Temporary Handler](Temporary-Handler)
-- [Throttled Handler](Throttled-Handler)
+- [[Temporary Handler]]
+- [[Throttled Handler]]
 ### Other Features
-- [Authenticator](Authenticator)
-- [Cookies](Cookies)
+- [[Authenticator]]
+- [[Cookies]]
 - [HttpSession](Http-Session)
 ---
 - [Documentation](https://www.kttdevelopment.com/simplehttpserver/docs)
