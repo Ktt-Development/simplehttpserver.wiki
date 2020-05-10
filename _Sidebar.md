@@ -2,8 +2,6 @@
 - [[Home]]
 - [[Setup]]
 ### Server
-- [Creating a Http Server](Creating-A-Simple-Http-Server)
-- ~~[Creating a Https Server](Creating-A-Simple-Https-Server)~~
 - [[Creating A Server]]
 - [[Adding Contexts]]
 - [[Accessing The Server]]
