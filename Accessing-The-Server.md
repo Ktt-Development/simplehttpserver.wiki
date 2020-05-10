@@ -13,4 +13,4 @@ In order for the server to be public you must know your [public ip address](http
 
 People outside your network can not connect unless you *port forward* the port your server is using. This process varies depending on your ISP and can often leave your network vulnerable to attackers. It is not suggested to do this unless you know what you are doing. You can learn how to port forward [here](https://www.google.com/search?q=How+to+port+forward) if you want to learn anyways.
 
-## More: [[Multithreaded Server]]
+### More: [[Multithreaded Server]]
