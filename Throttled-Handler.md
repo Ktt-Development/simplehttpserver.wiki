@@ -17,3 +17,5 @@ The session throttler limits the amount of simultaneous exchanges that a single 
 It accepts an optional predicate for the session that determines which sessions are subject to the limit. This is where you would put exempt users.
 
 See [Http Session](Http-Session) for more details.
+
+### More: [[Multithreaded Server]]
