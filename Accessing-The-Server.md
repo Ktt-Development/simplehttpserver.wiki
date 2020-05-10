@@ -12,3 +12,5 @@ The server also broadcasts to all the computers on your immediate internet netwo
 In order for the server to be public you must know your [public ip address](https://www.whatismyip.com/what-is-my-public-ip-address/) also known as your IPv4 Address. This is the address that others use to connect to the server. 
 
 People outside your network can not connect unless you *port forward* the port your server is using. This process varies depending on your ISP and can often leave your network vulnerable to attackers. It is not suggested to do this unless you know what you are doing. You can learn how to port forward [here](https://www.google.com/search?q=How+to+port+forward) if you want to learn anyways.
+
+## More: [[Multithreaded Server]]
