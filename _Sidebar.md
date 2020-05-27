@@ -18,7 +18,6 @@
 - [[Temporary Handler]]
 - [[Throttled Handler]]
 ### Other Features
-- [[Authenticator]]
 - [[Cookies]]
 - [[Http Session]]
 ---
