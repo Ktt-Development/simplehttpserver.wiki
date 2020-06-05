@@ -1,6 +1,6 @@
 ## Adding Contexts
 
-Contexts (more commonly known as *pages*) can be added using `#createContext(String)` and `#createContext(String,HttpHandler)`, where the first parameter is the context on the server and the [handler](Simple-Http-Handler) is the content.
+Contexts (more commonly known as *pages*) can be added using [`#createContext(String)`](https://www.kttdevelopment.com/repository/simplehttpserver/docs/com/kttdevelopment/simplehttpserver/SimpleHttpServer.html#createContext(java.lang.String)) and [`#createContext(String, HttpHandler)`](https://www.kttdevelopment.com/repository/simplehttpserver/docs/com/kttdevelopment/simplehttpserver/SimpleHttpServer.html#createContext(java.lang.String,com.sun.net.httpserver.HttpHandler)), where the first parameter is the context on the server and the [handler](Simple-Http-Handler) is the content.
 
 ```java
 final SimpleHttpServer server = SimpleHttpServer.create(8080);
