@@ -3,7 +3,7 @@ A temporary handler limits the handler to one exchange. This can be used for sin
 
 The handler also accepts an optional maximum time parameter to specify the maximum time the handler can exist for.
 
-For a random safe context you can use `SimpleHttpServer#getRandomContext`.
+For a random safe context you can use [`SimpleHttpServer#getRandomContext()`](https://www.kttdevelopment.com/repository/simplehttpserver/docs/com/kttdevelopment/simplehttpserver/SimpleHttpServer.html#getRandomContext()) or [`SimpleHttpServer#getRandomContext(String)`](https://www.kttdevelopment.com/repository/simplehttpserver/docs/com/kttdevelopment/simplehttpserver/SimpleHttpServer.html#getRandomContext(java.lang.String)) for a random context at a specific path.
 
 ### Example:
 ```java
