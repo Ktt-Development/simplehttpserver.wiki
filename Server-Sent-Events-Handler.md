@@ -4,7 +4,7 @@ The server sent events (SSE) handler allows a constant server to client connecti
 
 ## Pushing Events
 
-Events can be pushed using `#send(String)` which contains only data or can be sent using `#send(String,int,String)` which contains data, the retry time, and event type. These methods are thread safe.
+Events can be pushed using [`#push(String)`](https://www.kttdevelopment.com/repository/simplehttpserver/docs/com/kttdevelopment/simplehttpserver/handler/SSEHandler.html#push(java.lang.String)) which contains only data or can be sent using [`#push(String, int, String)`](https://www.kttdevelopment.com/repository/simplehttpserver/docs/com/kttdevelopment/simplehttpserver/handler/SSEHandler.html#push(java.lang.String,int,java.lang.String)) which contains data, the retry time, and event type. These methods are thread safe.
 
 ### Example:
 ```java
