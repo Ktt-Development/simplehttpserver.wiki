@@ -24,7 +24,7 @@ An exchange can be exempt from the server limit if it returns true from [`#canIg
 
 The exchange throttler limits the amount of simultaneous connections a single session can have.
 
-An [HttpSessionHandler](https://www.kttdevelopment.com/repository/simplehttpserver/docs/com/kttdevelopment/simplehttpserver/HttpSessionHandler.html) is required in order for the handler to retrieve sessions from the server.
+An [Http Session Handler](https://www.kttdevelopment.com/repository/simplehttpserver/docs/com/kttdevelopment/simplehttpserver/HttpSessionHandler.html) is required in order for the handler to retrieve sessions from the server.
 
 See [[Http Session]] for more details.
 
@@ -34,7 +34,7 @@ The maximum amount of session connections is determined by overriding [`#getMaxC
 
 The server session throttler limits the amount of simultaneous connections a single session can have and the total connections the server can have.
 
-An [HttpSessionHandler](https://www.kttdevelopment.com/repository/simplehttpserver/docs/com/kttdevelopment/simplehttpserver/HttpSessionHandler.html) is required in order for the handler to retrieve sessions from the server.
+An [Http Session Handler](https://www.kttdevelopment.com/repository/simplehttpserver/docs/com/kttdevelopment/simplehttpserver/HttpSessionHandler.html) is required in order for the handler to retrieve sessions from the server.
 
 See [[Http Session]] for more details.
 
