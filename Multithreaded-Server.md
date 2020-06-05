@@ -8,7 +8,7 @@ To process an unlimited amount of simultaneous threads you can use [`Executors#n
 
 ## Multithreaded server is not processing requests in parallel.
 
-Requests on the same context will process in parallel only for the user. This issue is caused by the browser, where it will not send duplicate requests to the same context to the server at the same time. 
+Requests to the same context will not run in parallel for a user that is accessing the same page more than once. This issue is caused by the browser, where it will not send duplicate requests to the same context to the server at the same time. 
 
 This is better explained [here](https://stackoverflow.com/a/58676470).
 
