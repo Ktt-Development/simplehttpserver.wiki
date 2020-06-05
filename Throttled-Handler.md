@@ -4,6 +4,8 @@ The throttled handler limits the amount of simultaneous connections to a handler
 
 The handler requires a connection throttler, which determines how to allocate the connections.
 
+**By default the server runs requests in series; you must use a [[multithreaded server]] for the throttler to work properly.**
+
 ### Exchange Throttler
 
 The exchange throttler limits the amount of simultaneous connections a single ip can have. 
