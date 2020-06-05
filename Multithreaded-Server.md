@@ -1,6 +1,6 @@
 ## Executor
 
-For a server to be multithreaded the executor must be changed to one that processes threads in parallel. The executor can be changed using `SimpleHttpServer#setExecutor(Executor)`.
+For a server to be multithreaded the executor must be changed to one that processes threads in parallel. The executor can be changed using [`SimpleHttpServer#setExecutor(Executor)`](https://www.kttdevelopment.com/repository/simplehttpserver/docs/com/kttdevelopment/simplehttpserver/SimpleHttpServer.html#setExecutor(java.util.concurrent.Executor)).
 
 To process a fixed amount of simultaneous threads you can use [`Executors#newFixedThreadPool(int)`](https://docs.oracle.com/javase/1.5.0/docs/api/java/util/concurrent/Executors.html#newFixedThreadPool(int)).
 
