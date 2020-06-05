@@ -24,7 +24,7 @@ The context determines where or directory would be located (after the handler's 
 
 This determines what name to use for the file (instead of the given file name).
 
-### Byte Loading Options
+### Byte Loading Option
 
 This enum determines how the files should be stored on the server.
 - `PRELOAD` will read the file only when it is added.
