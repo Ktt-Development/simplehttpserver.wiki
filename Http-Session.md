@@ -12,4 +12,4 @@ By default the server does not assign http sessions; to enable http sessions on 
 
 The session handler accepts a cookie parameter, which determines which cookie the session id is saved in on the client. By default this value is `__session-id`.
 
-By default session ids are given by using [`UUID#randomUUID()`](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/UUID.html#randomUUID()). Your own implementation can be set by overriding `#assignSessionId(HttpExchange)`; make sure you handle duplicates.
+By default session ids are given by using [`UUID#randomUUID()`](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/UUID.html#randomUUID()). Your own implementation can be set by overriding [`HttpSessionHandler#assignSessionId(HttpExchange)`](https://www.kttdevelopment.com/repository/simplehttpserver/docs/com/kttdevelopment/simplehttpserver/HttpSessionHandler.html#assignSessionID(com.sun.net.httpserver.HttpExchange)); make sure you handle duplicates.
