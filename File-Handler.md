@@ -24,9 +24,12 @@ The context determines where or directory would be located (after the handler's 
 
 This determines what name to use for the file (instead of the given file name).
 
-### Preload
+### Byte Loading Options
 
-This determines if the server should read the file once and save that in memory, instead of reading the file each time a user accesses the context.
+This enum determines how the files should be stored on the server.
+- `PRELOAD` will read the file only when it is added.
+- `WATCHLOAD` will read the file when it is added and any time it is modified.
+- `LIVELOAD` will read the file every time an exchange requests it.
 
 ### Walk
 
